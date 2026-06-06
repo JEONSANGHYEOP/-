@@ -5,7 +5,6 @@ const plants = [
     {name: "보스웰리아 소코트라나", image: "https://cafeptthumb-phinf.pstatic.net/MjAyNjAxMjBfMTEy/MDAxNzY4OTE1Nzc5MTEy.Q4mnl8N42yaa7zOjBux0MBEiG2LzIx_rvob7Vng4Lt0g.ZDnSsEpQ3OkGjjZuPKOemyEWvY2qcqN6KurBNhMHUbwg.JPEG/20231116_220340.jpg?type=w1600"},
     {name: "보스웰리아 디오스코리디스", image: "https://cafeptthumb-phinf.pstatic.net/MjAyNjA0MDZfMjc0/MDAxNzc1NDU3NjU2MzQy.neqs9Y2luJwVd9l-nRoqSOHcySK8rPrR2wMuEZOrljwg.QnlwbLWkcHcIHSDDGjE0OvTkq-_w8GaSd4JfkO2GyVsg.JPEG/externalFile.jpg?type=w1600"},
     {name: "보스웰리아 네글렉타", image: "https://cafeptthumb-phinf.pstatic.net/MjAyNjA1MTRfMjY3/MDAxNzc4NzU0MzIwODM0.ZgC6-xEtZ0TorIi_t29mHd2oAZ6XzB00aEprifC_WSMg.YWqfQKxuXQUajTdHQWIV8J8lBIkVDOjCfse-4-LCKoYg.JPEG/IMG%EF%BC%BF4683.jpg?type=w1600"},
-    {name: "보스웰리아 포포비아나", image: "images/보스웰리아 포포비아나.jpg"},
     {name: "부르세라 비핀난타", image: "https://cafeptthumb-phinf.pstatic.net/MjAyNTA4MjJfMTEw/MDAxNzU5NDIyMTgxMzU5.FGPFF1IAZS7QWYjgxNpc-EsrkK86UMGYe6ojRBpQunUg.2iUszvO69CiOpwXLSauxRfkAcxeYPN5xrTCDmGnUTeYg.JPEG/20250705_230606.jpg?type=w1600"},
     {name: "부르세라 코팔리페라", image: "https://cafeptthumb-phinf.pstatic.net/MjAyNTEwMDNfMjg4/MDAxNzU5NDIyMTgxMzU5.FGPFF1IAZS7QWYjgxNpc-EsrkK86UMGYe6ojRBpQunUg.2iUszvO69CiOpwXLSauxRfkAcxeYPN5xrTCDmGnUTeYg.JPEG/20250705_230606.jpg?type=w1600"},
     {name: "코미포라 마파이도하", image: "https://cafeptthumb-phinf.pstatic.net/MjAyNTA5MjVfMjQz/MDAxNzU4ODA4MDE5MjIx.IOZUkbxIAsk0zmPIBVdUlGk6btKDmHpJNB2GNFjz0iYg.KGYo24L3pojRiI3vGNbQYU7tRnP-tiUgYMWtLB7dPz8g.JPEG/20240316_232128.jpg?type=w1600"},
